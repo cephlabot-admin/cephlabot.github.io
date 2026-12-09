@@ -1,9 +1,8 @@
-# Cephlabot public verification keys
+# public verification keys
 
 **Status: In development.**
 
-Owned by the [`cephlabot` organization](https://github.com/cephlabot), this
-repository intentionally publishes public verification keys for CephLab household
+This repository intentionally publishes public verification keys for household
 integrations through GitHub Pages. Private keys and application credentials belong
 in the integration operator's secure runtime storage, never in this repository.
 
