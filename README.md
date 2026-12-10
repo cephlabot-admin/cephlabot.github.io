@@ -9,7 +9,12 @@ in the integration operator's secure runtime storage, never in this repository.
 ## Tesla Fleet public key
 
 - Source: [`.well-known/appspecific/com.tesla.3p.public-key.pem`](.well-known/appspecific/com.tesla.3p.public-key.pem)
-- Required public URL: <https://cephlabot.github.io/.well-known/appspecific/com.tesla.3p.public-key.pem>
+- Published copy: [Tesla Fleet public key](https://cephlabot-admin.github.io/cephlabot.github.io/.well-known/appspecific/com.tesla.3p.public-key.pem)
+- Tesla registration path: `/.well-known/appspecific/com.tesla.3p.public-key.pem`
+  at the root of the app's registered domain.
+
+The published copy is served under a GitHub Pages project path. The previously
+listed `cephlabot.github.io` root URL returned HTTP 404 on 2026-12-09.
 
 Tesla requires a PEM-encoded EC public key on the `prime256v1` (`secp256r1`)
 curve to remain available at this path. Keep `.nojekyll` in place for the static
